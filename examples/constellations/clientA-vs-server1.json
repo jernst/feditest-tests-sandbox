@@ -1,13 +1,13 @@
 {
     "roles": {
         "client": {
-            "nodedriver": "SandboxMultClientDriver_ImplementationA",
+            "nodedriver": "sandbox.SandboxMultClientDriver_ImplementationA",
             "parameters": null,
             "accounts": null,
             "non_existing_accounts": null
         },
         "server": {
-            "nodedriver": "SandboxMultServerDriver_Implementation1",
+            "nodedriver": "sandbox.SandboxMultServerDriver_Implementation1",
             "parameters": null,
             "accounts": null,
             "non_existing_accounts": null

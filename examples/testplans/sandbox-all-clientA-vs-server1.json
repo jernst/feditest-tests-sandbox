@@ -28,13 +28,13 @@
         {
             "roles": {
                 "client": {
-                    "nodedriver": "SandboxMultClientDriver_ImplementationA",
+                    "nodedriver": "sandbox.SandboxMultClientDriver_ImplementationA",
                     "parameters": null,
                     "accounts": null,
                     "non_existing_accounts": null
                 },
                 "server": {
-                    "nodedriver": "SandboxMultServerDriver_Implementation1",
+                    "nodedriver": "sandbox.SandboxMultServerDriver_Implementation1",
                     "parameters": null,
                     "accounts": null,
                     "non_existing_accounts": null
@@ -45,5 +45,5 @@
     ],
     "name": "All sandbox tests running clientA against server1",
     "type": "feditest-testplan",
-    "feditest_version": "0.5"
+    "feditest_version": "0.6.1"
 }
